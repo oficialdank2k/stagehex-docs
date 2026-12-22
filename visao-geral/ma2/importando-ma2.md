@@ -51,9 +51,7 @@ Execute as macros na ordem: Import Layers → Patch Fixtures → Move Fixtures �
 
 ***
 
-## Selecionando Fixtures StageHex
-
-<figure><img src="../../.gitbook/assets/ma2-ma3d/2-ma2-fixture-types.png" alt="Fixture Types MA2"><figcaption><p>Fixtures da biblioteca StageHex no grandMA2</p></figcaption></figure>
+## Adicionando fixtures no grandMA2
 
 **Para adicionar fixtures manualmente:**
 

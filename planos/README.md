@@ -1,29 +1,69 @@
 ---
 icon: money-check-dollar-pen
+description: Um plano só, o StageHex Classic, com todas as ferramentas e exportações.
 ---
 
 # Planos
 
-A StageHex oferece três planos pensados para diferentes níveis de uso — desde testes iniciais até produção profissional completa de eventos, rigging e iluminação.
+O StageHex é vendido em um plano só, o **StageHex Classic**. Ele inclui o plugin para SketchUp com as cinco barras de ferramentas, a biblioteca de treliças, fixtures, estruturas, áudio e vídeo, e todas as exportações: MA2 XML, cena MA3D, MVR, GDTF e formatos 3D.
+
+Os planos antigos **Basic** e **Pro** viraram o StageHex Classic. Se você já assina um deles, a assinatura continua valendo e você não passa a pagar mais do que paga hoje.
 
 ***
 
-## Comparativo de Planos
+## Preço e trial
 
-<table><thead><tr><th>Recurso</th><th width="150" align="center">StageHex Trial</th><th width="150" align="center">StageHex Basic</th><th width="150" align="center">StageHex Pro</th></tr></thead><tbody><tr><td><strong>Plugin SketchUp</strong></td><td align="center">✔</td><td align="center">✔</td><td align="center">✔</td></tr><tr><td><strong>Main Tools</strong></td><td align="center">✔ Completas</td><td align="center">✔ Essenciais</td><td align="center">✔ Completas</td></tr><tr><td><strong>Event Tools</strong></td><td align="center">✔</td><td align="center">✔</td><td align="center">✔</td></tr><tr><td><strong>Rigging Tools</strong></td><td align="center">✔</td><td align="center">✖</td><td align="center">✔</td></tr><tr><td><strong>Lighting Tools</strong></td><td align="center">✔ Completas</td><td align="center">✔ Básicas</td><td align="center">✔ Completas</td></tr><tr><td><strong>Video / Audio Tools</strong></td><td align="center">✔</td><td align="center">✔</td><td align="center">✔</td></tr><tr><td><strong>Distribuição Automática</strong></td><td align="center">✔</td><td align="center">✖</td><td align="center">✔</td></tr><tr><td><strong>Gerenciador de Camadas</strong></td><td align="center">✔</td><td align="center">✖</td><td align="center">✔</td></tr><tr><td><strong>Patch Automático</strong></td><td align="center">✔</td><td align="center">✖</td><td align="center">✔</td></tr></tbody></table>
+Preço mensal e anual, duração do trial e o que muda em cada um ficam na página de preços:
 
-***
+**→** [**Ver preços do StageHex Classic**](https://stagehex.com/pricing)
 
-## Bibliotecas e Exportações
-
-<table><thead><tr><th>Recurso</th><th width="150" align="center">StageHex Trial</th><th width="150" align="center">StageHex Basic</th><th width="150" align="center">StageHex Pro</th></tr></thead><tbody><tr><td><strong>MA2 Library</strong></td><td align="center">✖</td><td align="center">✔</td><td align="center">✔</td></tr><tr><td><strong>Depence Library</strong></td><td align="center">✖</td><td align="center">✖</td><td align="center">✔</td></tr><tr><td><strong>Exportação MA2</strong></td><td align="center">✖</td><td align="center">✔</td><td align="center">✔</td></tr><tr><td><strong>Exportação MVR</strong></td><td align="center">✖</td><td align="center">✖</td><td align="center">✔</td></tr><tr><td><strong>Reports Técnicos</strong></td><td align="center">✖</td><td align="center">✖</td><td align="center">✔</td></tr></tbody></table>
-
-***
-
-## Escolha seu Plano
-
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th></tr></thead><tbody><tr><td><strong>StageHex Trial</strong></td><td>Gratuito para avaliação completa das ferramentas no SketchUp</td></tr><tr><td><strong>StageHex Basic</strong></td><td>Para produção real com exportação MA2 e biblioteca cloud</td></tr><tr><td><strong>StageHex Pro</strong></td><td>Produção profissional completa com todas as funcionalidades</td></tr></tbody></table>
+* O trial não pede cartão e vale uma vez por conta.
+* Assinar durante o trial mantém a mesma licença.
+* Você pode cancelar a renovação quando quiser. O acesso continua até o fim do período já pago.
 
 {% hint style="info" %}
-Acesse [stagehex.com](https://www.stagehex.com) para criar sua conta e escolher o plano ideal para suas necessidades.
+Para assinar, trocar o cartão ou ver faturas, entre na sua conta em [stagehex.com](https://stagehex.com/account/subscriptions). Veja também [Cancelar a renovação](../account/cancel-renewal.md) e [Pagamento recusado](../account/payment-failed.md).
 {% endhint %}
+
+***
+
+## O que o plano inclui
+
+<table>
+<thead>
+<tr>
+<th>Recurso</th>
+<th width="150" align="center">StageHex Classic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Plugin SketchUp</strong> com Main, Event, Rigging, Lighting e Video/Audio Tools</td>
+<td align="center">✔</td>
+</tr>
+<tr>
+<td><strong>Distribuição automática</strong> de equipamentos em treliças</td>
+<td align="center">✔</td>
+</tr>
+<tr>
+<td><strong>Patch DMX</strong> por incremento, seleção ou automático</td>
+<td align="center">✔</td>
+</tr>
+<tr>
+<td><strong>Gerenciador de Camadas</strong></td>
+<td align="center">✔</td>
+</tr>
+<tr>
+<td><strong>Exportação MA2 XML</strong> e <strong>cena MA3D</strong></td>
+<td align="center">✔</td>
+</tr>
+<tr>
+<td><strong>Exportação MVR</strong>, <strong>GDTF</strong> e formatos 3D</td>
+<td align="center">✔</td>
+</tr>
+<tr>
+<td><strong>Reports técnicos</strong></td>
+<td align="center">Planejado</td>
+</tr>
+</tbody>
+</table>

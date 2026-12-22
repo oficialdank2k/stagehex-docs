@@ -8,16 +8,6 @@ Integração da StageHex com o ecossistema grandMA2, incluindo exportação de f
 
 ***
 
-## Biblioteca StageHex para MA2
-
-A **StageHex Cloud** instala e atualiza automaticamente a biblioteca de fixtures **StageHex** no grandMA2.
-
-{% hint style="info" %}
-Basta manter a StageHex Cloud aberta para receber atualizações automáticas da biblioteca.
-{% endhint %}
-
-***
-
 ## Compatibilidade
 
 ### grandMA2 onPC

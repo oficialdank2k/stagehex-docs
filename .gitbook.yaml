@@ -1,0 +1,14 @@
+# Configuração do GitBook. O help do painel (help.stagehex.com) também lê os redirects daqui (308).
+root: ./
+
+structure:
+  readme: README.md
+  summary: SUMMARY.md
+
+redirects:
+  visao-geral/depence: suporta-importar-exportar/formatos-de-exportacao.md
+  visao-geral/depence/importando: suporta-importar-exportar/formatos-de-exportacao.md
+  visao-geral/depence/biblioteca: suporta-importar-exportar/formatos-de-exportacao.md
+  planos/stagehex-trial: planos/README.md
+  planos/stagehex-basic: planos/README.md
+  planos/stagehex-pro: planos/README.md

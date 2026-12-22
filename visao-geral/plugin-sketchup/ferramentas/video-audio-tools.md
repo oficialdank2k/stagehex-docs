@@ -82,45 +82,6 @@ Cria um line array de caixas de som:
 
 ***
 
-## Disponibilidade por Plano
+## Disponibilidade
 
-<table>
-<thead>
-<tr>
-<th>Ferramenta</th>
-<th width="100" align="center">Trial</th>
-<th width="100" align="center">Basic</th>
-<th width="100" align="center">Pro</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Inserir Painel LED</td>
-<td align="center">✔</td>
-<td align="center">✔</td>
-<td align="center">✔</td>
-</tr>
-<tr>
-<td>Desenhar Painel LED</td>
-<td align="center">✔</td>
-<td align="center">✔</td>
-<td align="center">✔</td>
-</tr>
-<tr>
-<td>Inserir Caixa de Som</td>
-<td align="center">✔</td>
-<td align="center">✔</td>
-<td align="center">✔</td>
-</tr>
-<tr>
-<td>Inserir Arranjo de Áudio</td>
-<td align="center">✔</td>
-<td align="center">✔</td>
-<td align="center">✔</td>
-</tr>
-</tbody>
-</table>
-
-{% hint style="info" %}
-Todas as ferramentas de Video/Audio Tools estão disponíveis em todos os planos.
-{% endhint %}
+Todas as ferramentas de Video/Audio Tools fazem parte do plano [StageHex Classic](../../../planos/README.md).

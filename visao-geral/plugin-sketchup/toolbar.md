@@ -83,51 +83,10 @@ As posições das barras são salvas automaticamente e restauradas ao reabrir o 
 
 ***
 
-## Disponibilidade por Plano
+## Disponibilidade
 
-<table>
-<thead>
-<tr>
-<th>Barra</th>
-<th width="150" align="center">Trial</th>
-<th width="150" align="center">Basic</th>
-<th width="150" align="center">Pro</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Main Tools</strong></td>
-<td align="center">✔ Completas</td>
-<td align="center">✔ Essenciais</td>
-<td align="center">✔ Completas</td>
-</tr>
-<tr>
-<td><strong>Event Tools</strong></td>
-<td align="center">✔</td>
-<td align="center">✔</td>
-<td align="center">✔</td>
-</tr>
-<tr>
-<td><strong>Rigging Tools</strong></td>
-<td align="center">✔</td>
-<td align="center">✖</td>
-<td align="center">✔</td>
-</tr>
-<tr>
-<td><strong>Lighting Tools</strong></td>
-<td align="center">✔ Completas</td>
-<td align="center">✔ Básicas</td>
-<td align="center">✔ Completas</td>
-</tr>
-<tr>
-<td><strong>Video/Audio Tools</strong></td>
-<td align="center">✔</td>
-<td align="center">✔</td>
-<td align="center">✔</td>
-</tr>
-</tbody>
-</table>
+Todas as barras de ferramentas fazem parte do plano [StageHex Classic](../../planos/README.md).
 
 {% hint style="warning" %}
-Ferramentas não disponíveis no seu plano aparecerão desabilitadas (cinza) na barra de ferramentas.
+Sem assinatura ou trial ativo, as ferramentas aparecem desabilitadas (cinza) na barra de ferramentas.
 {% endhint %}

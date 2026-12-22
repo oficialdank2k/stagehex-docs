@@ -90,7 +90,7 @@ No SketchUp, acesse:
 | **Mostrar Todas as Barras**     | Exibe todas as barras de ferramentas da StageHex                          |
 | **Ocultar Todas as Barras**     | Oculta todas as barras de ferramentas da StageHex                         |
 | **Resetar Posições das Barras** | Restaura as barras de ferramentas para suas posições padrão               |
-| **Autenticar**                  | Permite autenticação manual caso a comunicação com a StageHex Cloud falhe |
+| **Autenticar**                  | Permite autenticação manual caso a comunicação com o StageHex Agent falhe |
 | **Status do Plugin**            | Exibe informações sobre o estado atual do plugin e da licença             |
 | **Sobre StageHex**              | Mostra informações sobre a versão do plugin                               |
 
@@ -98,7 +98,7 @@ No SketchUp, acesse:
 
 ## Autenticação Manual
 
-A opção **Autenticar** permite realizar a autenticação manualmente quando houver problemas de comunicação com a StageHex Cloud.
+A opção **Autenticar** permite realizar a autenticação manualmente quando houver problemas de comunicação com o StageHex Agent.
 
 {% hint style="warning" %}
 Use esta opção apenas se o plugin apresentar falha na autenticação automática. Em condições normais, a autenticação é feita automaticamente ao iniciar o SketchUp.
@@ -126,7 +126,7 @@ Exibe informações detalhadas sobre o estado atual do plugin e da licença.
 | **Modo**             | Estado da conexão (Online / Sem Internet)       |
 | **Usuário**          | Nome do usuário autenticado                     |
 | **Email**            | Email da conta StageHex                         |
-| **Plano**            | Plano de assinatura ativo (Trial, Basic ou Pro) |
+| **Plano**            | Plano de assinatura ativo (StageHex Classic)    |
 | **Expira em**        | Data de expiração da licença                    |
 | **Última validação** | Data e hora da última verificação de licença    |
 
