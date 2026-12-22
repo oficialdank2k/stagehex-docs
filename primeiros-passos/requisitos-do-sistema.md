@@ -16,7 +16,7 @@
 <tbody>
 <tr>
 <td><strong>Sistema Operacional</strong></td>
-<td>Windows 10 ou 11 (64 bits)</td>
+<td>Windows 10 ou 11 (64 bits) ou macOS, numa versão que rode o SketchUp 2025 ou superior</td>
 </tr>
 <tr>
 <td><strong>Processador</strong></td>
@@ -57,7 +57,7 @@
 <tbody>
 <tr>
 <td><strong>Sistema Operacional</strong></td>
-<td>Windows 11 (64 bits)</td>
+<td>Windows 11 (64 bits) ou macOS atual</td>
 </tr>
 <tr>
 <td><strong>Processador</strong></td>
@@ -103,14 +103,14 @@
 <tbody>
 <tr>
 <td><strong>SketchUp</strong></td>
-<td>2025 ou superior</td>
+<td>2025, 2026 ou 2027</td>
 <td align="center">✔</td>
 </tr>
 </tbody>
 </table>
 
 {% hint style="danger" %}
-O plugin StageHex funciona **exclusivamente** com SketchUp 2025 ou versões mais recentes. Versões anteriores não são compatíveis.
+O StageHex Classic funciona **exclusivamente** com SketchUp 2025, 2026 e 2027, no Windows e no Mac. Versões anteriores do SketchUp não são compatíveis.
 {% endhint %}
 
 ### Exportação de Cenas
@@ -127,7 +127,7 @@ O plugin StageHex funciona **exclusivamente** com SketchUp 2025 ou versões mais
 <tr>
 <td><strong>Exportação MA2</strong></td>
 <td align="center">.xml</td>
-<td>grandMA2 onPC ou grandMA3 onPC</td>
+<td>grandMA2 onPC (Windows). No Mac, o arquivo é salvo numa pasta que você escolhe, para levar ao grandMA2</td>
 </tr>
 <tr>
 <td><strong>MVR</strong></td>
@@ -137,13 +137,13 @@ O plugin StageHex funciona **exclusivamente** com SketchUp 2025 ou versões mais
 <tr>
 <td><strong>MA3D Scene</strong></td>
 <td align="center">.gmamedia</td>
-<td>MA 3D (visualizador grandMA2)</td>
+<td>MA 3D (visualizador grandMA2), só no Windows</td>
 </tr>
 </tbody>
 </table>
 
 {% hint style="warning" %}
-Para exportar no formato **MA3D Scene**, o **MA 3D** deve estar instalado no computador.
+Para exportar no formato **MA3D Scene**, o **MA 3D** deve estar instalado no computador. O MA 3D só existe para Windows: no Mac, essa exportação não está disponível.
 {% endhint %}
 
 ***
@@ -184,15 +184,7 @@ A conexão com a internet é obrigatória para instalação, autorização do co
 <td align="center">✖</td>
 </tr>
 <tr>
-<td>macOS</td>
-<td align="center">✖</td>
-</tr>
-<tr>
 <td>Linux</td>
-<td align="center">✖</td>
-</tr>
-<tr>
-<td>ARM / Apple Silicon</td>
 <td align="center">✖</td>
 </tr>
 <tr>
