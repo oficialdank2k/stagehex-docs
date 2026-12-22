@@ -13,11 +13,9 @@ StageHex Docs/
 │   │   │   ├── event-tools/
 │   │   │   ├── rigging-tools/
 │   │   │   └── lighting-tools/
-│   │   ├── instalacao/
 │   │   ├── sketchup/
 │   │   ├── ma2-ma3d/     # Screenshots grandMA2 e MA 3D
-│   │   ├── ma3/          # Screenshots grandMA3
-│   │   └── depence/      # Screenshots Depence
+│   │   └── ma3/          # Screenshots grandMA3
 │   └── includes/         # Snippets reutilizaveis
 │
 ├── .githooks/            # Git hooks (pre-commit para otimizar GIFs)
@@ -31,11 +29,8 @@ StageHex Docs/
 │   ├── atualizacao/
 │   └── requisitos-do-sistema.md
 │
-├── planos/               # Secao: Planos
-│   ├── README.md
-│   ├── stagehex-trial.md
-│   ├── stagehex-basic.md
-│   └── stagehex-pro.md
+├── planos/               # Secao: Planos (um plano so: StageHex Classic; precos em stagehex.com/pricing)
+│   └── README.md
 │
 ├── visao-geral/          # Secao: Visao Geral
 │   ├── plugin-sketchup/
@@ -53,21 +48,22 @@ StageHex Docs/
 │   │   ├── exportando.md       # Exportando do SketchUp
 │   │   ├── importando-ma2.md   # Importando macros no MA2
 │   │   └── importando-ma3d.md  # Importando cena no MA 3D
-│   ├── ma3/              # Integracao grandMA3
-│   │   ├── README.md           # Visao geral e compatibilidade
-│   │   ├── exportando.md       # Exportando MVR do SketchUp
-│   │   └── importando.md       # Importando MVR no MA3
-│   └── depence/          # Integracao Depence
+│   └── ma3/              # Integracao grandMA3
 │       ├── README.md           # Visao geral e compatibilidade
-│       ├── biblioteca.md       # Biblioteca StageHex no Depence
-│       └── importando.md       # Importando MVR no Depence
+│       ├── exportando.md       # Exportando MVR do SketchUp
+│       └── importando.md       # Importando MVR no MA3
 │
 ├── suporta-importar-exportar/
 │   ├── formatos-de-importacao.md
 │   └── formatos-de-exportacao.md
 │
+├── account/              # Secao: Conta e licencas (painel, StageHex Agent, cobranca, seguranca)
+│
+├── releases/             # Release notes (StageHex Cloud: so historico)
+│
 ├── README.md             # Pagina inicial
 ├── SUMMARY.md            # Indice de navegacao (OBRIGATORIO)
+├── .gitbook.yaml         # Configuracao e redirects (o help do painel tambem usa)
 ├── package.json          # Scripts npm
 └── CLAUDE.md             # Este arquivo
 ```
@@ -204,3 +200,22 @@ npm run optimize:gifs
 ## Idioma
 - Toda documentacao esta em **Portugues (Brasil)**
 - Manter consistencia no idioma ao criar/editar paginas
+
+## Help do painel (help.stagehex.com)
+
+Este repositorio e a **unica fonte** do help do painel StageHex (`stagehex-manager-ng`). O painel le este repositorio
+como submodulo git e converte o formato GitBook na hora do build (`src/lib/help/gitbook.ts` no painel). Nao edite
+o help no painel: edite aqui.
+
+- Pagina nova: crie o `.md` e coloque no `SUMMARY.md`. Pagina fora do SUMMARY nao aparece no help.
+- Pagina removida ou renomeada: adicione o caminho antigo em `redirects:` no `.gitbook.yaml` (o help responde 308).
+- Blocos suportados pelo painel: `{% hint %}` (info, warning, danger, success), `{% tabs %}`/`{% tab %}`,
+  `{% include %}`, `<figure>`, `<table>` (inclusive `data-view="cards"`). Outro bloco `{% ... %}` quebra o build do help.
+- Links entre paginas: caminho relativo ao `.md` (`../account/two-factor.md`). Links para o painel:
+  `https://stagehex.com/...` (o help troca pelo endereco do ambiente).
+- Nao citar Depence nem a biblioteca de fixtures do grandMA2: deixaram de ser oferecidas (dez/2026). Exportacoes MA2 XML e
+  cena MA3D continuam. O app de desktop e o StageHex Agent (o StageHex Cloud so aparece no historico de releases).
+- O StageHex Agent e baixado so em Downloads, dentro da conta, com assinatura do Classic (trial incluido). Nao indicar
+  pagina publica de download.
+- Nao citar StageHex Studio, View ou a linha NG (em desenvolvimento, ocultos).
+- Para a mudanca chegar ao site: push aqui → no painel, `npm run help:sync` → commit do submodulo → deploy.

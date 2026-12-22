@@ -1,64 +1,38 @@
 # Atualização
 
-Atualizações de software, plugins e bibliotecas de assets são detectadas e aplicadas automaticamente enquanto o computador estiver conectado à internet.
+O StageHex Agent confere sozinho, enquanto o computador está conectado à internet, se há uma versão nova do StageHex Classic. A atualização é feita por ele, com um clique.
 
 ***
 
-## 1. Notificações de Atualização
+## 1. Aviso de versão nova
 
-Quando uma atualização estiver disponível, o StageHex Cloud notificará você diretamente através do sistema de notificações do Windows:
+Quando sai uma versão estável nova:
 
-<figure><img src="../../.gitbook/assets/atualizacao/1-stagehex-notification-updates.png" alt=""><figcaption><p>Notificações do Windows – Atualizações Disponíveis</p></figcaption></figure>
+* a linha do **StageHex Classic** no Agent mostra a versão instalada e a nova (por exemplo, `1.4.0 → 1.5.0`) e o botão **Atualizar**;
+* a sua conta mostra um aviso em **Notificações**. O aviso por e-mail é opcional: ligue ou desligue em **Configurações › Preferências**.
 
-As notificações podem incluir atualizações para:
-- **StageHex Cloud**: Aplicativo principal
-- **Plugin SketchUp**: Plugin StageHex para SketchUp
-- **Biblioteca MA2**: Fixtures para grandMA2
-- **Biblioteca Depence**: Assets para Depence
-
-Clique na notificação para abrir o StageHex Cloud e iniciar a atualização.
+Para conferir na hora, use **Conferir agora** no Agent.
 
 ***
 
-## 2. Banner de Atualização
+## 2. Atualizar
 
-Ao abrir o StageHex Cloud com uma atualização pendente, um banner será exibido no topo da tela:
-
-<figure><img src="../../.gitbook/assets/atualizacao/2-stagehex-cloud-update-card.png" alt=""><figcaption><p>Banner de Atualização – StageHex Cloud</p></figcaption></figure>
-
-Clique no botão **Baixar** para iniciar o download e instalação da nova versão.
-
-{% hint style="info" %}
-O StageHex Cloud será reiniciado automaticamente após a instalação da atualização.
-{% endhint %}
-
-***
-
-## 3. Configurações e Atualizações Individuais
-
-Na tela de **Configurações**, você pode gerenciar e atualizar componentes individualmente:
-
-<figure><img src="../../.gitbook/assets/atualizacao/3-stagehex-settings.png" alt=""><figcaption><p>Configurações – Gerenciamento de Componentes</p></figcaption></figure>
-
-Para cada componente, você pode:
-- Ver a **versão atual** instalada
-- Selecionar a **versão do software** correspondente (ex: SketchUp 2026)
-- Clicar em **Atualizar** para baixar a versão mais recente
+1. Feche o SketchUp.
+2. No Agent, clique em **Atualizar** na linha do StageHex Classic e aguarde.
+3. Abra o SketchUp de novo.
 
 {% hint style="warning" %}
-Certifique-se de fechar o SketchUp antes de atualizar o plugin para evitar conflitos.
+Feche o SketchUp antes de atualizar o plugin, para evitar conflitos com os arquivos em uso.
 {% endhint %}
+
+Quando tudo está atualizado, o Agent mostra **Em dia**.
 
 ***
 
-## Componentes Atualizáveis
+## Versões anteriores e beta
 
-| Componente | Descrição | Disponibilidade |
-|------------|-----------|-----------------|
-| **SketchUp Plugin** | Plugin StageHex para SketchUp | Todos os planos |
-| **MA2 Library** | Biblioteca de fixtures para grandMA2 | Basic e Pro |
-| **Depence Library** | Assets para Depence | Somente Pro |
+Em [Downloads](https://stagehex.com/account/downloads), na sua conta, ficam as notas de cada versão, a versão beta (quando existe) e as três versões estáveis anteriores. Veja [Baixar e conferir o instalador](../../account/download-and-verify.md).
 
 {% hint style="info" %}
-A disponibilidade de bibliotecas varia conforme o plano contratado. Consulte a página de [Planos](../../planos/README.md) para mais detalhes.
+O histórico das versões do antigo StageHex Cloud continua em [Release Notes](../../releases/stage-hex-cloud/README.md).
 {% endhint %}

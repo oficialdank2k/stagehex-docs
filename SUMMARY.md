@@ -7,9 +7,6 @@
   * [Atualização](primeiros-passos/atualizacao/README.md)
   * [Requisitos do Sistema](primeiros-passos/requisitos-do-sistema.md)
 * [Planos](planos/README.md)
-  * [StageHex Trial](planos/stagehex-trial.md)
-  * [StageHex Basic](planos/stagehex-basic.md)
-  * [StageHex Pro](planos/stagehex-pro.md)
 
 ## Visão Geral
 
@@ -56,18 +53,28 @@
 * [grandMA3](visao-geral/ma3/README.md)
   * [Exportando para grandMA3](visao-geral/ma3/exportando.md)
   * [Importando no grandMA3](visao-geral/ma3/importando.md)
-* [Depence](visao-geral/depence/README.md)
-  * [Biblioteca StageHex](visao-geral/depence/biblioteca.md)
-  * [Importando no Depence](visao-geral/depence/importando.md)
 
 ## Suporta Importar / Exportar
 
 * [Formatos de Importação](suporta-importar-exportar/formatos-de-importacao.md)
 * [Formatos de Exportação](suporta-importar-exportar/formatos-de-exportacao.md)
 
+## Conta e licenças
+
+* [Criar a conta e entrar](account/create-account.md)
+* [Instalar o StageHex Agent e autorizar o computador](account/install-agent.md)
+* [Transferir a licença para outro computador](account/transfer-license.md)
+* [Limite de dispositivos](account/device-limit.md)
+* [Baixar e conferir o instalador](account/download-and-verify.md)
+* [Pagamento recusado](account/payment-failed.md)
+* [Cancelar a renovação](account/cancel-renewal.md)
+* [Verificação em duas etapas](account/two-factor.md)
+* [Trocar e-mail ou senha](account/email-and-password.md)
+* [Abrir um chamado](account/open-ticket.md)
+
 ## Release Notes
 
-* [StageHex Cloud](releases/stage-hex-cloud/README.md)
+* [StageHex Cloud (histórico)](releases/stage-hex-cloud/README.md)
   * [v1.0.23](releases/stage-hex-cloud/v1.0.23.md)
   * [v1.0.22](releases/stage-hex-cloud/v1.0.22.md)
   * [v1.0.21](releases/stage-hex-cloud/v1.0.21.md)

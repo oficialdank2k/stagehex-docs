@@ -59,7 +59,7 @@ Biblioteca de componentes organizada por categorias, permitindo inserir diretame
 3. Clique no modelo para posicionar
 
 {% hint style="info" %}
-Os componentes são sincronizados automaticamente da StageHex Cloud conforme seu plano de assinatura.
+Os componentes da biblioteca StageHex são atualizados automaticamente enquanto a sua assinatura do StageHex Classic está ativa.
 {% endhint %}
 
 ***

@@ -78,7 +78,7 @@ A janela **StageHex Export** possui quatro abas:
 
 ## Exportar MVR/MA3
 
-Exportação no formato MVR (My Virtual Rig) para softwares de visualização como grandMA3 e Depence.
+Exportação no formato MVR (My Virtual Rig) para softwares de visualização como o grandMA3.
 
 <figure><img src="../../.gitbook/assets/sketchup/export-interface/export-mvr.png" alt="Exportar MVR"><figcaption><p>Tela de exportação MVR</p></figcaption></figure>
 
@@ -178,7 +178,7 @@ O **MVR** (My Virtual Rig) é um formato padrão da indústria que inclui:
 * **Geometrias 3D** do palco e cenário (opcional)
 
 {% hint style="info" %}
-O MVR é compatível com Depence, Capture, Vectorworks, grandMA3 e outros softwares de visualização.
+O MVR é compatível com grandMA3, Capture, Vectorworks e outros softwares de visualização.
 {% endhint %}
 
 ***
