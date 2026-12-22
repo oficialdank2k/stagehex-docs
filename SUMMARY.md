@@ -66,12 +66,10 @@
 * [Transferir a licença para outro computador](account/transfer-license.md)
 * [Limite de dispositivos](account/device-limit.md)
 * [Baixar e conferir o instalador](account/download-and-verify.md)
-* [Planos e trial](account/plans-and-trial.md)
 * [Pagamento recusado](account/payment-failed.md)
 * [Cancelar a renovação](account/cancel-renewal.md)
 * [Verificação em duas etapas](account/two-factor.md)
 * [Trocar e-mail ou senha](account/email-and-password.md)
-* [Classic e NG](account/classic-and-ng.md)
 * [Abrir um chamado](account/open-ticket.md)
 
 ## Release Notes

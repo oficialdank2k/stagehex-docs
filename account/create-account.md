@@ -1,5 +1,5 @@
 ---
-description: "Uma conta StageHex vale para o Classic, para o NG e para o StageHex Agent."
+description: "Uma conta StageHex vale para o painel, o StageHex Agent e o StageHex Classic."
 ---
 
 # Criar a conta e entrar

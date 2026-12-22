@@ -4,11 +4,11 @@ description: "O Agent liga o computador à sua conta pelo navegador, com um cód
 
 # Instalar o StageHex Agent e autorizar o computador
 
-O StageHex Agent é gratuito e serve para qualquer conta. Ele autoriza o computador, ocupa a vaga da licença e baixa os apps que a sua assinatura libera.
+O StageHex Agent autoriza o computador, ocupa a vaga da licença e instala o StageHex Classic. O download fica em Downloads, na sua conta, para quem tem assinatura do Classic, inclusive no trial.
 
 ## Instalar
 
-1. Entre no painel e abra [Downloads](https://stagehex.com/account/downloads).
+1. Entre na sua conta em [stagehex.com](https://stagehex.com/account) e abra [Downloads](https://stagehex.com/account/downloads).
 2. Baixe o **StageHex Agent** e confira o SHA-256 do arquivo (veja [Baixar e conferir o instalador](download-and-verify.md)).
 3. Instale e abra o Agent.
 
@@ -26,7 +26,7 @@ Se passar do prazo, peça um código novo no Agent. Cada código vale uma autori
 
 ## O que a autorização faz
 
-- Ocupa uma vaga em cada licença de Studio e de Classic que tenha acesso e vaga livre. O View usa a vaga do Studio.
+- Ocupa uma vaga da sua licença do StageHex Classic, se houver vaga livre.
 - Sem vaga livre, a página avisa e o Agent entra só para baixar. Para liberar uma vaga, veja [Transferir a licença para outro computador](transfer-license.md).
 - Avisamos por e-mail e em Notificações sempre que um computador é autorizado.
 

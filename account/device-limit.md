@@ -19,7 +19,3 @@ Um computador desativado pode ser reautorizado em Licenças › Dispositivos, de
 ## Histórico
 
 Em **Licenças › Histórico** ficam todas as autorizações e desativações, inclusive as feitas pelo suporte, com data e computador.
-
-## Studio e View
-
-O View é o visualizador 3D e requer o Studio. Ele usa a vaga do Studio no mesmo computador, sem ocupar uma vaga própria.

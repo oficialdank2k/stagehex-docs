@@ -215,4 +215,7 @@ o help no painel: edite aqui.
   `https://stagehex.com/...` (o help troca pelo endereco do ambiente).
 - Nao citar Depence nem a biblioteca de fixtures do grandMA2: deixaram de ser oferecidas (dez/2026). Exportacoes MA2 XML e
   cena MA3D continuam. O app de desktop e o StageHex Agent (o StageHex Cloud so aparece no historico de releases).
+- O StageHex Agent e baixado so em Downloads, dentro da conta, com assinatura do Classic (trial incluido). Nao indicar
+  pagina publica de download.
+- Nao citar StageHex Studio, View ou a linha NG (em desenvolvimento, ocultos).
 - Para a mudanca chegar ao site: push aqui → no painel, `npm run help:sync` → commit do submodulo → deploy.

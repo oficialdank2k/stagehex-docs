@@ -12,3 +12,5 @@ redirects:
   planos/stagehex-trial: planos/README.md
   planos/stagehex-basic: planos/README.md
   planos/stagehex-pro: planos/README.md
+  account/plans-and-trial: planos/README.md
+  account/classic-and-ng: planos/README.md

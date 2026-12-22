@@ -10,7 +10,9 @@ O StageHex Agent substitui o antigo StageHex Cloud. Se o Cloud ainda está insta
 
 ## 1. Baixar o StageHex Agent
 
-1. Abra a página de [download](https://stagehex.com/download) ou, já dentro da sua conta, [Downloads](https://stagehex.com/account/downloads).
+O StageHex Agent fica em **Downloads**, dentro da sua conta, para quem tem assinatura do StageHex Classic, inclusive no trial (veja [Planos](../../planos/README.md)).
+
+1. Entre na sua conta em [stagehex.com](https://stagehex.com/account) e abra [Downloads](https://stagehex.com/account/downloads).
 2. Baixe o instalador do StageHex Agent para o seu sistema.
 3. Se quiser conferir o arquivo, compare o SHA-256 com o valor mostrado em Downloads. O passo a passo está em [Baixar e conferir o instalador](../../account/download-and-verify.md).
 
@@ -36,8 +38,6 @@ Abra o arquivo `.dmg` e arraste o **StageHex Agent** para a pasta **Aplicativos*
 Se o macOS avisar que não pode verificar o app, abra **Ajustes do Sistema › Privacidade e Segurança** e use **Abrir Mesmo Assim**.
 {% endtab %}
 {% endtabs %}
-
-O Agent é gratuito e serve para qualquer conta StageHex.
 
 ***
 
